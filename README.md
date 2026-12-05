@@ -1,12 +1,14 @@
 # Space Maker
 
-**Give Your Sound Some Space.**
+**From Small Rooms to Infinite Spaces.**
 
-Sometimes, less is more. Space Maker combines a subtly modulated delay with three carefully crafted algorithmic reverbs, offering three distinct spaces to add depth, dimension and movement to your sound.
+Every sound deserves its own space. Space Maker brings together eight algorithmic reverb designs inspired by the pioneering work of legendary audio engineers and designers, spanning decades of innovation from the 1960s to the 2010s.
 
-Keep it simple or build rich, evolving atmospheres. The delay can be synchronized to your DAW tempo, with Quarter, Eighth and Dotted Eighth note divisions for perfectly timed echoes.
+From tight, controlled studio reflections to vast, immersive soundscapes, each algorithm offers a different way to shape the space around your sound.
 
-No unnecessary complexity. Just the perfect combination of delay and reverb to bring your sound to life.
+An integrated, switchable Gate gives you additional control, cutting off the reverb tail when you stop playing for a tighter, more defined response.The wet signal can also be shaped with a simple one-knob compressor, adding density and control to your reverberation.
+
+Eight spaces. Countless atmospheres. Your sound, your universe.
 
 **Explore. Craft. Find. Enjoy your own sound!**
 
@@ -24,41 +26,34 @@ Distributed as a free **Windows VST3** plugin by [FMR Labs](https://github.com/F
 
 ## Features
 
-* Delay controls: **Delay**, **Feedback**, **Mix**, **Note**, **Right foot switch**
-* Reverb controls: **Size**, **Filter**, **Mix**, **Type**, **Left foot switch**
+* Reverb controls: **Size**, **Filter**, **Mix**, **Type**, **Foot switch**
+* Gate controls: **Thresh**, **Speed**, **Clear**
+* Compressor controls: **Comp**
 * Mono or stereo (`1-1`, `2-2`), independent processing per channel
-* Star-shaped activation LEDs
+* Star-shaped activation LED
 * Runs at any host sample rate: the engine works at 48 kHz, with automatic resampling when the host runs at another rate. The resampler latency is reported to the host.
 * Lightweight: small algorithmic tasks, no allocation or lock on the audio thread
 
 ## How it works
 
-### Delay
-Activated with the **right footswitch**.
+Activated with the **footswitch**.
 
 | Control | Function |
 |---|---|
-| Delay | delay time from 75 to 1000ms. When turned full to the right, it picks up the DAW's BPM. |
-| Note | When synchronized to DAW's BPM, divide it by. |
-| Feedback | Adjust the repetition level from 0 to 90%. |
-| Mix | Adjust the amount of delay mixed with the input signal. |
-
-### Reverb
-Activated with the **left footswitch**.
-
-| Control | Function |
-|---|---|
-| Type | Select betwwen Hall, Plate and Spring type reverb. |
 | Size | Adjust the size of the reverb. |
 | Filter | Filtering of the signal sent into the reverb. |
 | Mix | Adjust the amount of reverb mixed with the input signal. |
+| Type | Select type reverb. |
+| Thresh | Sets the gate threshold. Triggered by the dry input signal, it cuts the reverb tail without affecting the dry signal.|
+| Speed | 3 selectable speeds for the gate. |
+| Clear | When gate is totaly off, clear the tank. |
+| Comp | One-knob compressor, apply only on wet-signal. |
 
 ## Signal chain
 
 ```
 Host (any fs, 1-2 ch)
  → [fs ≠ 48 kHz] resampling → 48 kHz
- → Delay
  → Reverb
  → [fs ≠ 48 kHz] resampling → host fs
 ```
