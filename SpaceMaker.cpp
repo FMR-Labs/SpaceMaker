@@ -9,7 +9,6 @@
 
 #include <algorithm>
 
-// utiliser struct Parameters et SpaceMakerDSP::SetParam pour ne pas dupliquer les infos ?
 SpaceMaker::SpaceMaker(const InstanceInfo& info) : iplug::Plugin(info, MakeConfig(SeMr_kNumParams, kNumPresets))
 {
   GetParam(SeMr_kSize)->InitInt("Size", 2048, 0, 4095);
