@@ -170,8 +170,8 @@ void SpaceMakerDSP::ProcessEngine(sample** inputs, sample** outputs, int nFrames
 		SetLed(SeMr_kCtrlLED, LedBleue, 0.0f, 0);
 	}
 	
-	inputL = inputs[0][s];
-	if( nChans > 1 )	inputR = inputs[1][s];
+	inputL = static_cast<float>(inputs[0][s]);
+	if( nChans > 1 )	inputR = static_cast<float>(inputs[1][s]);
 	else				inputR = inputL;
 
 	mReverb->Process( inputL, inputR, &VoutReverbL, &VoutReverbR, mParams.KrSize, mParams.MixReverb, mParams.MixDry, activateReverb );
