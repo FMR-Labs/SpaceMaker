@@ -10,7 +10,7 @@
 			<key>factoryFunction</key>
 			<string>SpaceMaker_Factory</string>
 			<key>manufacturer</key>
-			<string>FMR Labs</string>
+			<string>FMRL</string>
 			<key>name</key>
 			<string>FMR Labs: SpaceMaker</string>
 			<key>sandboxSafe</key>
@@ -20,17 +20,17 @@
 			<key>type</key>
 			<string>aufx</string>
 			<key>version</key>
-			<integer>65792</integer>
+			<integer>65793</integer>
 		</dict>
 	</array>
 	<key>AudioUnit Version</key>
-	<string>0x00010001</string>
+	<string>0x00010101</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>English</string>
 	<key>CFBundleExecutable</key>
 	<string>SpaceMaker</string>
 	<key>CFBundleGetInfoString</key>
-	<string>SpaceMaker v1.1.0 Copyright 2026 FMR Labs</string>
+	<string>SpaceMaker v1.1.1 Copyright 2027 FMR Labs</string>
 	<key>CFBundleIdentifier</key>
 	<string>com.FMRLabs.audiounit.SpaceMaker</string>
 	<key>CFBundleInfoDictionaryVersion</key>
@@ -40,11 +40,11 @@
 	<key>CFBundlePackageType</key>
 	<string>BNDL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.1.0</string>
+	<string>1.1.1</string>
 	<key>CFBundleSignature</key>
 	<string>SeMr</string>
 	<key>CFBundleVersion</key>
-	<string>1.1.0</string>
+	<string>1.1.1</string>
 	<key>CSResourcesFileMapped</key>
 	<true/>
 	<key>LSMinimumSystemVersion</key>
